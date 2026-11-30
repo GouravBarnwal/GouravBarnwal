@@ -2,6 +2,8 @@
 
 ### Computer Vision | Applied Machine Learning | Backend Engineering
 
+### Resume: https://drive.google.com/file/d/1JJHWuWTgBjOE43BXYYB0Sg9OeC9vZvEY/view?usp=drivesdk
+
 Computer Science undergraduate focused on **Computer Vision, Applied Machine Learning, and production backend systems**. I enjoy building end-to-end systems that take ML models beyond experiments and turn them into usable, tested applications.
 
 Currently focused on computer vision anomaly detection, AI-assisted developer tools, and reliable ML deployment.
